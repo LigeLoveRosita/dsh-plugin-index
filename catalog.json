@@ -5,8 +5,8 @@
       "id": "dsh-plugin-bili-resolver",
       "name": "lizi-bli",
       "displayName": "Bilibili 解析",
-      "summary": "默认用本机 Pillow 生成 B 站视频卡片，还能生成 VRChat 用的临时 MP4 直链。Windows 需安装 Python 3.10+。",
-      "latestVersion": "1.6.2",
+      "summary": "本机生成 B 站视频卡片。VRChat 取流优先使用本机登录态，只返回通过匿名复测的临时 MP4。",
+      "latestVersion": "1.6.3",
       "keywords": [
         "bilibili",
         "astrbot_plugin_bili_resolver",
