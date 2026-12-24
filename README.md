@@ -1,5 +1,15 @@
 # LigeLoveRosita 的 DeepSeek Harness 插件索引
 
+## DSH Desktop 社区插件市场
+
+打开「来源 → 添加标准来源」，在「来源清单 URL」填入下面的地址，然后切换至「LigeLoveRosita 的插件」。
+
+```text
+https://dsh-plugin-index-amber.vercel.app/catalog-source.json
+```
+
+Vercel 从 main 自动部署。插件数据维护在 `catalog.json`，清单和查询接口分别由 `api/source.js` 与 `api/plugins.js` 提供。下方的 index.json 用于另一种客户端索引格式。
+
 ## Bilibili 解析
 
 [下载 Windows 安装包](https://github.com/LigeLoveRosita/astrbot_plugin_bili_resolver/archive/refs/heads/main.zip) · [插件代码和安装说明](https://github.com/LigeLoveRosita/astrbot_plugin_bili_resolver)
@@ -16,6 +26,3 @@
 https://raw.githubusercontent.com/LigeLoveRosita/dsh-plugin-index/main/index.json
 ```
 
-## 社区插件市场
-
-「添加标准来源」使用另一套协议。清单为 `catalog-source.json`，同源查询接口为 `/v1/plugins`。需要 HTTPS 并返回 application/json。部署 `worker.js` 后使用部署域名下的 `/catalog-source.json`。GitHub 网页地址不能作为来源清单。
