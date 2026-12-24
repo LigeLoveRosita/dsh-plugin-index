@@ -6,7 +6,7 @@
   },
   "plugins": [
     {
-      "name": "dsh-plugin-bili-resolver",
+      "name": "lizi-bli",
       "title": {
         "en": "Bilibili Resolver",
         "zh": "Bilibili 解析"
@@ -19,12 +19,10 @@
       "author": "LigeLoveRosita / chufeng",
       "versions": [
         {
-          "version": "1.6.0",
-          "publishTimestamp": 1798101388,
+          "version": "1.6.1",
+          "publishTimestamp": 1798107693,
           "source": {
-            "type": "git",
-            "url": "https://github.com/LigeLoveRosita/astrbot_plugin_bili_resolver",
-            "commit": "068eee9a8a39d246dab99798f237525a32b63144"
+            "type": "npm"
           }
         }
       ]
