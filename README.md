@@ -16,7 +16,7 @@ Vercel 从 main 自动部署。插件数据维护在 `catalog.json`，清单和�
 
 可选安装位置的用户请解压后运行 `Install-DSH-Desktop.cmd`，完全重启客户端后在「插件 → 已安装」查看。安装器会创建独立虚拟环境。
 
-市场安装适用于 Windows 默认 desktop 配置。请先安装 Python 3.10+、Git 和 Python Launcher，下载并解压插件后在插件目录执行 `py -3 -m pip install -r requirements-bridge.txt`。请勿重复安装两个版本。
+市场安装使用 [`lizi-bli@1.6.1`](https://www.npmjs.com/package/lizi-bli)。Windows 需已安装 Python 3.10+ 和 Python Launcher。首次启动会自动安装 Python 依赖。
 
 ## 自定义插件索引
 

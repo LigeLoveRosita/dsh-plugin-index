@@ -3,10 +3,10 @@
   "items": [
     {
       "id": "dsh-plugin-bili-resolver",
-      "name": "dsh-plugin-bili-resolver",
+      "name": "lizi-bli",
       "displayName": "Bilibili 解析",
-      "summary": "B 站视频、热评、搜索与下载。Windows 市场版需预装 Python 依赖，详见主页。",
-      "latestVersion": "1.6.0",
+      "summary": "B 站视频、热评、搜索与下载。Windows 需安装 Python 3.10+ 和 Python Launcher。",
+      "latestVersion": "1.6.1",
       "keywords": [
         "bilibili",
         "astrbot_plugin_bili_resolver",
@@ -16,12 +16,12 @@
       "repository": {
         "url": "https://github.com/LigeLoveRosita/astrbot_plugin_bili_resolver"
       },
-      "installSource": {
-        "kind": "github",
-        "commit": "068eee9a8a39d246dab99798f237525a32b63144"
-      },
       "publisher": {
         "name": "LigeLoveRosita"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "lizi-bli"
       }
     }
   ],
