@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/catalog-source.json",
+      "destination": "/api/source"
+    },
+    {
+      "source": "/v1/plugins",
+      "destination": "/api/plugins"
+    },
+    {
+      "source": "/",
+      "destination": "/api/source"
+    }
+  ]
+}
