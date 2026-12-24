@@ -5,8 +5,8 @@
       "id": "dsh-plugin-bili-resolver",
       "name": "lizi-bli",
       "displayName": "Bilibili 解析",
-      "summary": "本机生成 B 站视频卡片。VRChat 取流优先使用本机登录态，只返回通过匿名复测的临时 MP4。",
-      "latestVersion": "1.6.3",
+      "summary": "用本机生成 B 站图片卡片，为 VRChat 选择最高可匿名播放的 MP4，并提示链接有效期。Windows 需 Python 3.10+。",
+      "latestVersion": "1.6.4",
       "keywords": [
         "bilibili",
         "astrbot_plugin_bili_resolver",

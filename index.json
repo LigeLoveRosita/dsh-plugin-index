@@ -19,6 +19,13 @@
       "author": "LigeLoveRosita / chufeng",
       "versions": [
         {
+          "version": "1.6.4",
+          "publishTimestamp": 1798114388,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
           "version": "1.6.3",
           "publishTimestamp": 1798110429,
           "source": {
