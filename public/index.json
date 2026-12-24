@@ -12,12 +12,19 @@
         "zh": "Bilibili 解析"
       },
       "description": {
-        "en": "Video details, comments, search and downloads. Requires Windows Python dependencies.",
-        "zh": "解析 B 站链接，查看热评、搜索和下载视频。Windows 市场版需预装 Python 依赖。"
+        "en": "Bilibili video cards and temporary MP4 links for VRChat.",
+        "zh": "B 站视频图片卡片和 VRChat 临时 MP4 直链。"
       },
       "icon": "https://raw.githubusercontent.com/LigeLoveRosita/astrbot_plugin_bili_resolver/068eee9a8a39d246dab99798f237525a32b63144/logo.png",
       "author": "LigeLoveRosita / chufeng",
       "versions": [
+        {
+          "version": "1.6.2",
+          "publishTimestamp": 1798109148,
+          "source": {
+            "type": "npm"
+          }
+        },
         {
           "version": "1.6.1",
           "publishTimestamp": 1798107694,

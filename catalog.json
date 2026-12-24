@@ -5,8 +5,8 @@
       "id": "dsh-plugin-bili-resolver",
       "name": "lizi-bli",
       "displayName": "Bilibili 解析",
-      "summary": "B 站视频、热评、搜索与下载。Windows 需安装 Python 3.10+ 和 Python Launcher。",
-      "latestVersion": "1.6.1",
+      "summary": "默认用本机 Pillow 生成 B 站视频卡片，还能生成 VRChat 用的临时 MP4 直链。Windows 需安装 Python 3.10+。",
+      "latestVersion": "1.6.2",
       "keywords": [
         "bilibili",
         "astrbot_plugin_bili_resolver",
