@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "title": {
+    "en": "LigeLoveRosita Plugins",
+    "zh": "LigeLoveRosita 的插件"
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-bili-resolver",
+      "title": {
+        "en": "Bilibili Resolver",
+        "zh": "Bilibili 解析"
+      },
+      "description": {
+        "en": "Video details, comments, search and downloads. Requires Windows Python dependencies.",
+        "zh": "解析 B 站链接，查看热评、搜索和下载视频。Windows 市场版需预装 Python 依赖。"
+      },
+      "icon": "https://raw.githubusercontent.com/LigeLoveRosita/astrbot_plugin_bili_resolver/068eee9a8a39d246dab99798f237525a32b63144/logo.png",
+      "author": "LigeLoveRosita / chufeng",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "publishTimestamp": 1798101388,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/LigeLoveRosita/astrbot_plugin_bili_resolver",
+            "commit": "068eee9a8a39d246dab99798f237525a32b63144"
+          }
+        }
+      ]
+    }
+  ]
+}

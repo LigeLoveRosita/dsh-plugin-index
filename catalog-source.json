@@ -1,0 +1,23 @@
+{
+  "manifestVersion": "1.0.0",
+  "providerId": "github.ligeloverosita.dsh",
+  "name": "LigeLoveRosita 的插件",
+  "attribution": {
+    "name": "LigeLoveRosita",
+    "url": "https://github.com/LigeLoveRosita/dsh-plugin-index"
+  },
+  "transport": {
+    "kind": "https-json",
+    "method": "GET",
+    "endpoint": "https://cdn.jsdelivr.net/gh/LigeLoveRosita/dsh-plugin-index@main/v1/plugins"
+  },
+  "query": {
+    "supported": [
+      "q",
+      "limit"
+    ],
+    "defaultLimit": 50,
+    "maxLimit": 50,
+    "sorts": []
+  }
+}
