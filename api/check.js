@@ -14,6 +14,8 @@ module.exports=async(req,res)=>{
   const packages=npm?.objects?.map(x=>x.package.name+'@'+x.package.version).sort()
   const stamp=crypto.createHash('sha256').update(JSON.stringify([catalog,packages,feed])).digest('hex')
   const version=release?.tag_name?.match(/^launcher-v(\d+\.\d+\.\d+)$/)?.[1]
+  const asset=release?.assets?.find(a=>a.name==='LiziDSH.exe')
+  const digest=asset?.digest?.match(/^sha256:([a-f0-9]{64})$/)?.[1]
   res.setHeader('Cache-Control','public, max-age=15, s-maxage=60, stale-while-revalidate=30')
-  res.status(200).json({version:version||null,stamp})
+  res.status(200).json({version:digest?version:null,digest,stamp})
 }
