@@ -61,6 +61,13 @@
       "author": "LigeLoveRosita",
       "versions": [
         {
+          "version": "1.2.5",
+          "publishTimestamp": 1798202798,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
           "version": "1.2.2",
           "publishTimestamp": 1798187197,
           "source": {
