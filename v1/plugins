@@ -28,8 +28,8 @@
       "id": "dsh-plugin-lizi-clean",
       "name": "lizi-clean",
       "displayName": "会话删除",
-      "summary": "点击会话旁的「…」或右键选择「删除」，确认后永久删除本地对话记录。",
-      "latestVersion": "1.2.1",
+      "summary": "点击会话旁的「…」，选择「删除」，确认后永久删除本地对话记录。",
+      "latestVersion": "1.2.2",
       "keywords": [
         "清理",
         "会话",

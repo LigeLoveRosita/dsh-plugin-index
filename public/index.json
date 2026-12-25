@@ -55,11 +55,18 @@
         "zh": "会话删除"
       },
       "description": {
-        "zh": "点击会话旁的「…」或右键选择「删除」，确认后永久删除本地对话记录。",
-        "en": "Delete a conversation from its three-dot or right-click menu after confirmation."
+        "zh": "点击会话旁的「…」，选择「删除」，确认后永久删除本地对话记录。",
+        "en": "Delete a conversation from its three-dot menu after confirmation."
       },
       "author": "LigeLoveRosita",
       "versions": [
+        {
+          "version": "1.2.2",
+          "publishTimestamp": 1798187197,
+          "source": {
+            "type": "npm"
+          }
+        },
         {
           "version": "1.2.1",
           "publishTimestamp": 1798183402,
