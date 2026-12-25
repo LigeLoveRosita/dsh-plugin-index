@@ -29,7 +29,7 @@
       "name": "lizi-clean",
       "displayName": "会话删除",
       "summary": "点击会话旁的「…」或右键选择「删除」，确认后永久删除本地对话记录。",
-      "latestVersion": "1.1.0",
+      "latestVersion": "1.1.1",
       "keywords": [
         "清理",
         "会话",
