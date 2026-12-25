@@ -55,11 +55,18 @@
         "zh": "会话删除"
       },
       "description": {
-        "en": "Right-click a conversation and confirm to permanently delete its local log.",
-        "zh": "右键单条工作区会话，确认后永久删除本地对话记录。"
+        "zh": "点击会话旁的「…」或右键选择「删除」，确认后永久删除本地对话记录。",
+        "en": "Delete a conversation from its three-dot or right-click menu after confirmation."
       },
       "author": "LigeLoveRosita",
       "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1798177954,
+          "source": {
+            "type": "npm"
+          }
+        },
         {
           "version": "1.0.0",
           "publishTimestamp": 1798177370,

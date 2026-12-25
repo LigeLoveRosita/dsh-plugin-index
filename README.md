@@ -10,11 +10,11 @@ https://dsh-plugin-index-amber.vercel.app/catalog-source.json
 
 Vercel 从 main 自动部署。插件数据维护在 `catalog.json`，清单和查询接口分别由 `api/source.js` 与 `api/plugins.js` 提供。下方的 index.json 用于另一种客户端索引格式。
 
-## 会话删除 · lizi-clean 1.0.0
+## 会话删除 · lizi-clean 1.1.0
 
-右键单条工作区会话，确认后永久删除本地对话记录。 删除后无法恢复。
+点击会话旁的「…」或右键选择「删除」，确认后永久删除本地对话记录。 删除后无法恢复。
 
-[安装与使用说明](https://github.com/LigeLoveRosita/lizi-clean) · [Windows 安装包](https://github.com/LigeLoveRosita/lizi-clean/archive/refs/tags/v1.0.0.zip) · [npm](https://www.npmjs.com/package/lizi-clean)
+[安装与使用说明](https://github.com/LigeLoveRosita/lizi-clean) · [Windows 安装包](https://github.com/LigeLoveRosita/lizi-clean/archive/refs/tags/v1.1.0.zip) · [npm](https://www.npmjs.com/package/lizi-clean)
 
 ## Bilibili 解析
 
