@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>插件动态 · LiziDSH</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif;background:linear-gradient(145deg,#e2edff,#f9fbff 50%,#e7f7ff) fixed;color:#142746;margin:0}main{max-width:790px;margin:auto;padding:7vh 22px}header,section,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{margin:0;font-size:32px;letter-spacing:-1px}a{color:#1457c4;text-decoration:none}header a,button{background:#fff;border:1px solid #d7e1f1;color:#22456e;padding:9px 16px;border-radius:24px;cursor:pointer;font:inherit}header a,button[aria-pressed=true]{color:white;background:#145ed8}nav{justify-content:flex-start;margin:30px 0 18px}article{background:#ffffffdd;box-shadow:0 5px 24px #28497b09;border-radius:19px;padding:20px 24px;margin:12px 0}small,time{font-size:14px;color:#526889}strong{font-size:18px}b{color:#1460cb;font-size:14px;margin-right:12px}p{margin:8px 0 0;color:#425577;overflow-wrap:anywhere}footer{margin-top:26px}
+</style>
+<main><header><div><a style="background:none;color:#145ed8;border:none;padding:0" href="https://github.com/LigeLoveRosita/dsh-plugin-updates">LiziDSH ↗</a><h1>插件动态</h1></div><a href="https://github.com/LigeLoveRosita/dsh-plugin-updates/releases/latest/download/LiziDSH.exe">下载启动器 ↓</a></header>
+<nav><button aria-pressed="true">全部</button><button>新增</button><button>更新</button></nav>
+<div id="list" aria-live="polite">正在读取更新记录…</div><footer><small>在启动器右上角打开「更新动态」，即可安装或更新插件。</small></footer></main>
+<script>
+let entries=[],filter='全部'
+const list=document.querySelector('#list')
+function node(parent,tag,text){const el=document.createElement(tag);el.textContent=text;parent.append(el);return el}
+function draw(){
+ list.replaceChildren()
+ for(const x of entries.filter(x=>filter==='全部'||filter===x.kind)){
+ const card=node(list,'article',''),head=node(card,'section',''),title=node(head,'strong','')
+ node(title,'b',x.kind);title.append(x.title+'  v'+x.version)
+ node(head,'time',new Date(x.date).toLocaleDateString('zh-CN'))
+ node(card,'p',x.detail);node(card,'small',x.name)
+ }
+ if(!list.children.length)list.textContent='暂无记录'
+}
+for(const b of document.querySelectorAll('button'))b.onclick=()=>{filter=b.textContent;for(const x of document.querySelectorAll('button'))x.setAttribute('aria-pressed',x===b);draw()}
+async function refresh(){try{const res=await fetch('/v1/updates');if(!res.ok)throw Error();entries=(await res.json()).entries;draw()}catch{if(!entries.length)list.textContent='暂时无法获取动态，请稍后刷新。'}}
+refresh();setInterval(refresh,300000)
+</script></html>
