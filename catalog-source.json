@@ -9,7 +9,7 @@
   "transport": {
     "kind": "https-json",
     "method": "GET",
-    "endpoint": "https://cdn.jsdelivr.net/gh/LigeLoveRosita/dsh-plugin-index@main/v1/plugins"
+    "endpoint": "https://dsh.lizi.click/v1/plugins"
   },
   "query": {
     "supported": [

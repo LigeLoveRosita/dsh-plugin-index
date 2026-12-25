@@ -5,7 +5,7 @@
 打开「来源 → 添加标准来源」，在「来源清单 URL」填入下面的地址，然后切换至「LigeLoveRosita 的插件」。
 
 ```text
-https://dsh-plugin-index-amber.vercel.app/catalog-source.json
+https://dsh.lizi.click/catalog-source.json
 ```
 
 Vercel 从 main 自动部署。插件数据维护在 `catalog.json`，清单和查询接口分别由 `api/source.js` 与 `api/plugins.js` 提供。下方的 index.json 用于另一种客户端索引格式。
@@ -29,6 +29,6 @@ Vercel 从 main 自动部署。插件数据维护在 `catalog.json`，清单和�
 支持「自定义插件索引」的版本可使用以下地址。
 
 ```
-https://raw.githubusercontent.com/LigeLoveRosita/dsh-plugin-index/main/index.json
+https://dsh.lizi.click/
 ```
 
