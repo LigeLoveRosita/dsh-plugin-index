@@ -10,13 +10,13 @@ https://dsh.lizi.click/catalog-source.json
 
 Vercel 从 main 自动部署。插件数据维护在 `catalog.json`，清单和查询接口分别由 `api/source.js` 与 `api/plugins.js` 提供。下方的 index.json 用于另一种客户端索引格式。
 
-## 会话删除 · lizi-clean 1.2.0
+## 会话删除 · lizi-clean 1.2.1
 
-[下载 Windows 图形启动器](https://github.com/LigeLoveRosita/lizi-clean/releases/download/v1.2.0/LiziDSH.exe) · 支持会话删除和 Bilibili 解析的批量安装与卸载。
+[下载 Windows 图形启动器](https://github.com/LigeLoveRosita/lizi-clean/releases/download/v1.2.1/LiziDSH.exe) · 支持会话删除和 Bilibili 解析的批量安装与卸载。
 
 点击会话旁的「…」或右键选择「删除」，确认后永久删除本地对话记录。 删除后无法恢复。
 
-[安装与使用说明](https://github.com/LigeLoveRosita/lizi-clean) · [Windows 安装包](https://github.com/LigeLoveRosita/lizi-clean/releases/download/v1.2.0/lizi-clean-windows.zip) · [npm](https://www.npmjs.com/package/lizi-clean)
+[安装与使用说明](https://github.com/LigeLoveRosita/lizi-clean) · [Windows 安装包](https://github.com/LigeLoveRosita/lizi-clean/releases/download/v1.2.1/lizi-clean-windows.zip) · [npm](https://www.npmjs.com/package/lizi-clean)
 
 ## Bilibili 解析
 
