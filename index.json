@@ -52,7 +52,7 @@
       "name": "lizi-clean",
       "title": {
         "en": "Delete session",
-        "zh": "会话删除"
+        "zh": "清理大肥鱼工作区"
       },
       "description": {
         "zh": "点击会话旁的「…」，选择「删除」，确认后永久删除本地对话记录。",
